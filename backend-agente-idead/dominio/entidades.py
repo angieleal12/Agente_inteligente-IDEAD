@@ -28,9 +28,9 @@ class ResultadoPrediccion:
 
 
 class PeticionChatDTO(BaseModel):
+    sesion_id: str = Field(..., min_length=1, max_length=100)
     mensaje: str = Field(..., min_length=1, max_length=500)
     intentos_fallidos: int = Field(default=0, ge=0)
-
 
 class ContactoSoporteDTO(BaseModel):
     dependencia: str
@@ -48,3 +48,6 @@ class RespuestaChatDTO(BaseModel):
     escalar_humano: bool
     contacto_soporte: Optional[ContactoSoporteDTO] = None
     tiempo_respuesta_ms: float
+class ConsultaPendienteDTO(BaseModel):
+    sesion_id: str
+    pregunta: str = Field(..., min_length=5, max_length=500)

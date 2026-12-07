@@ -1,185 +1,373 @@
 {
   "metadata": {
-    "institucion": "Universidad del Tolima - IDEAD (UPMT)",
-    "plataforma": "Moodle 3.9 (Tu Aula Virtual)",
-    "version": "5.0.0-POO-ForosYArchivos-Definitiva"
+    "institucion": "Universidad del Tolima - Instituto de Educación a Distancia - Unidad de Pedagogía y Mediaciones Tecnológicas",
+    "plataforma": "Tu Aula Virtual",
+    "version": "2.0"
   },
   "soporte_upmt": {
-    "mensaje": "Profe, he intentado guiarte con todo el cariño en este proceso, pero veo que tu consulta requiere una revisión más personalizada en la plataforma. Como este aplicativo es un piloto enfocado exclusivamente en foros y archivos, te comparto los datos de contacto directo del equipo humano de la Unidad de Pedagogía y Mediaciones Tecnológicas (UPMT) para asistirte de inmediato:",
-    "correo": "upmt@ut.edu.co",
-    "whatsapp": "+57 300 000 0000",
+    "mensaje": "De momento no puedo responder esa consulta, pero puedes comunicarte con el equipo de la Unidad de Pedagogía y Mediaciones Tecnológicas a través de estos canales:",
+    "correo": "virtual@ut.edu.co",
+    "whatsapp": "3216475364",
     "horario": "Lunes a viernes de 8:00 a.m. a 12:00 m. y de 2:00 p.m. a 6:00 p.m."
   },
   "intents": [
     {
       "tag": "saludo",
       "patterns": [
-        "hola", "buenos dias", "buenas tardes", "buenas noches",
-        "hola asistente", "necesito ayuda", "saludos", "que tal", "profe", "hola profe",
-        "hola profe como va", "buen dia", "hola buenos dias", "hola buenas tardes",
-        "hola como esta", "que mas profe", "hola con quien hablo", "asistente hola",
-        "hola una pregunta", "buena tarde", "hola saludo", "hola disculpe la molestia",
-        "hola equipo upmt", "hola leal", "hola profe una duda"
+        "hola",
+        "hey",
+        "buenos dias",
+        "buenas tardes",
+        "buenas noches",
+        "hola asistente",
+        "hola angie",
+        "necesito ayuda",
+        "saludos",
+        "que tal",
+        "profe",
+        "hola profe",
+        "buen dia",
+        "hola buenos dias",
+        "hola buenas tardes",
+        "hola como estas",
+        "que mas",
+        "hola con quien hablo",
+        "hola una pregunta",
+        "buena tarde",
+        "hola disculpa la molestia",
+        "hola equipo upmt",
+        "hola una duda",
+        "oye"
       ],
-      "response": "¡Hola, profe! Qué gusto saludarte. Soy tu asistente virtual de la UPMT, listo para acompañarte y facilitarte la labor en Tu Aula Virtual (Moodle 3.9). Cuéntame, ¿qué deseas configurar hoy en tu espacio académico, un foro de discusión o la subida de un archivo de estudio?"
+      "response": "¡Hola, profe! Qué gusto saludarte. Soy **Angie IA**, tu asistente virtual de la UPMT, lista para acompañarte en la gestión de tus cursos en **Tu Aula Virtual**. Cuéntame, ¿qué deseas configurar hoy: un **foro de discusión** o la subida de un **archivo**?"
     },
     {
-      "tag": "foro_general_y_tipos",
+      "tag": "configuracion_de_un_foro_general",
       "patterns": [
-        "foro", "configurar un foro", "como creo un foro", "anadir foro en moodle",
-        "crear espacio de debate", "hacer un foro de discusion", "agregar actividad foro",
-        "tipos de foro", "que foros existen", "que puedo hacer con un foro",
-        "foro para uso general", "debate sencillo", "cada persona plantea un tema",
-        "como configuro el foro de la semana", "crear foro en tu aula virtual",
-        "nombre del foro", "descripcion del foro"
+        "foro",
+        "configurar un foro",
+        "como creo un foro",
+        "quiero aprender a hacer un foro",
+        "quiero aprender hacer un foro",
+        "anadir foro",
+        "crear espacio de debate",
+        "hacer un foro de discusion",
+        "agregar actividad foro",
+        "como configuro el foro de la semana",
+        "crear foro en tu aula virtual",
+        "nombre del foro",
+        "descripcion del foro",
+        "pasos para crear un foro"
       ],
-      "response": "Con todo el gusto te acompaño a configurar tu foro en Tu Aula Virtual, mira los pasos que debes seguir:\n1. Ingresa a tu curso, haz clic en el ícono de engranaje ubicado en la esquina superior derecha y selecciona \"Activar edición\".\n2. Ubica la semana o unidad temática donde deseas el espacio y haz clic en el enlace \"+ Añadir una actividad o un recurso\".\n3. En la ventana que aparece, busca y selecciona la actividad \"Foro\", luego presiona el botón \"Agregar\".\n4. Escribe un título claro en \"Nombre del foro\" y en \"Descripción\" redacta detalladamente la consigna o pregunta orientadora para tus estudiantes[cite: 36].\n5. En el apartado \"Tipo de foro\", elige la opción que mejor se ajuste a tu estrategia pedagógica:\n   - **Debate sencillo:** Muestra un único tema central donde todos responden en la misma línea de conversación[cite: 36].\n   - **Foro para uso general:** Permite que cada estudiante abra un hilo o debate nuevo con total libertad[cite: 36].\n   - **Cada persona plantea un tema:** Exige que cada alumno cree un debate antes de poder leer las opiniones de sus compañeros[cite: 36].\n6. Desplázate al final de la página y haz clic en \"Guardar cambios y regresar al curso\" para que quede publicado."
+      "response": "Con todo gusto te acompaño a crear un foro en **Tu Aula Virtual**. Sigue estos pasos:\n\n1. Ingresa a tu curso y haz clic en el botón rojo **Activar edición**, ubicado en la esquina superior derecha justo debajo del ícono de engranaje.\n2. Selecciona la pestaña o unidad temática donde deseas ubicar el espacio, baja hasta el final del contenido y haz clic en **+ Añadir una actividad o un recurso**, ubicado en la parte inferior derecha.\n3. Elige la actividad **Foro** para abrir el formulario de configuración.\n4. En el apartado **General**, escribe un título claro en **Nombre del foro**, redacta la consigna en **Descripción** (puedes marcar *Muestra la descripción en la página del curso* si quieres dejarla visible) y selecciona el **Tipo de foro**.\n5. Luego puedes ajustar los apartados opcionales según tu estrategia: **Disponibilidad**, **Adjuntos y recuento de palabras**, **Suscripción y seguimiento**, **Bloqueo de discusión**, **Umbral de mensajes para bloqueo**, **Evaluación del foro completo**, **Calificaciones**, **Ajustes comunes del módulo**, **Restricciones de acceso**, **Finalización de actividad**, **Marcas** y **Competencias**.\n6. Al final de la página, haz clic en **Guardar cambios y regresar al curso** o en **Guardar cambios y mostrar**.\n\nSi necesitas saber cómo funciona alguno de esos apartados en detalle, pregúntame por el que quieras."
     },
-    
+    {
+      "tag": "foro_tipos",
+      "patterns": [
+        "tipos de foro",
+        "que tipo de foros hay",
+        "que tipos de foro existen",
+        "cuales son los tipos de foro",
+        "diferencia entre debate sencillo y uso general",
+        "foro para uso general",
+        "debate sencillo",
+        "cada persona plantea un tema",
+        "foro p y r",
+        "foro formato blog",
+        "que tipo de foro debo elegir"
+      ],
+      "response": "En el campo **Tipo de foro** encuentras cinco opciones según la dinámica que quieras manejar con tus estudiantes:\n\n- **Foro para uso general:** es el más abierto y viene por defecto, ya que permite que cualquier estudiante inicie un tema nuevo cuando lo necesite.\n- **Debate sencillo:** muestra un único tema central donde todos responden en la misma línea de conversación.\n- **Cada persona plantea un tema:** permite que cada estudiante abra exactamente un hilo de discusión, y todos pueden responder en los temas de sus compañeros.\n- **Foro P y R (Preguntas y Respuestas):** exige que el estudiante publique su propia respuesta antes de poder leer los aportes de los demás.\n- **Foro estándar que aparece en un formato de blog:** funciona igual que el de uso general, pero muestra el inicio de cada tema en formato de entrada de blog con un enlace para continuar la discusión."
+    },
     {
       "tag": "foro_disponibilidad",
       "patterns": [
-        "disponibilidad de foro", "fecha de entrega foro", "fecha limite foro",
-        "programar fechas del foro", "cerrar foro automaticamente",
-        "como le pongo fecha al foro", "abrir foro en una fecha"
+        "disponibilidad de foro",
+        "disponibilidad del foro",
+        "como configuro la disponibilidad del foro",
+        "quiero configurar la disponibilidad",
+        "como configuro la disponibilidad",
+        "configurar disponibilidad",
+        "fecha de entrega foro",
+        "fecha limite foro",
+        "programar fechas del foro",
+        "cerrar foro automaticamente",
+        "como le pongo fecha al foro",
+        "abrir foro en una fecha"
       ],
-      "response": "Claro que sí, profe. Para controlar los tiempos de participación de tus estudiantes en el foro:\n1. Despliega el acordeón **Disponibilidad** dentro de la configuración del foro[cite: 35, 37].\n2. Configura la **Fecha de entrega** y/o la **Fecha límite** marcando la casilla **Habilitar** al frente de cada una[cite: 37].\n3. Define el día, mes, año y hora exacta en que los estudiantes podrán enviar sus aportes o el momento en que el foro cerrará las entregas de forma automática[cite: 37]."
+      "response": "En el apartado **Disponibilidad** encuentras dos fechas que vienen desactivadas por defecto, por lo que primero debes marcar la casilla **Habilitar** al lado derecho de la que quieras usar y elegir el día, mes, año y hora:\n\n- **Fecha de entrega:** define el plazo esperado para que el estudiante participe y le aparece como recordatorio en el calendario, aunque después de esa fecha la plataforma todavía permite publicar aportes.\n- **Fecha límite:** es el cierre definitivo del foro, ya que una vez pasada esa fecha y hora el sistema bloquea automáticamente las publicaciones y nadie puede enviar más mensajes."
     },
-    {
-  "tag": "foro_rubricas_evaluacion",
-  "patterns": [
-    "como se utiliza lo de la rubrica",
-    "calificar con rubrica",
-    "como crear una rubrica en el foro",
-    "guia de evaluacion y rubrica",
-    "como funciona la rubrica de calificacion","como pongo una rubrica",
-    "matriz de evaluacion en el foro",
-    "evaluar por criterios",
-    "escala de notas con rubrica",
-    "donde pongo la rubrica de calificacion"
-  ],
-  "response": "Para utilizar y configurar una rúbrica de evaluación en tus espacios de Tu Aula Virtual (Moodle 3.9), haz lo siguiente:\n1. Ingresa a la configuración de tu foro o actividad y busca el apartado de **Calificación**.\n2. En el campo **Método de calificación**, despliega las opciones y selecciona **Rúbrica**.\n3. Guarda los cambios del módulo y haz clic en la opción **Definir rúbrica** para redactar tus criterios de desempeño y los niveles de valoración.\n4. Al calificar las entregas de tus estudiantes, Moodle te desplegará la matriz interactiva para asignar la puntuación exacta por cada criterio.",
-  "pasos": [
-    "Entrar a la configuración del foro o actividad en Moodle 3.9.",
-    "Seleccionar Rúbrica en el método de calificación.",
-    "Definir los criterios y niveles de valoración desde el panel de edición."
-  ]
-},
     {
       "tag": "foro_adjuntos_palabras",
       "patterns": [
-        "adjuntos", "tamano maximo del archivo adjunto", "numero maximo de archivos adjuntos",
-        "mostrar numero de palabras", "limite de megas en foro", "cuantos archivos pueden subir",
+        "adjuntos",
+        "adjuntos y recuento de palabras",
+        "tamano maximo del archivo adjunto",
+        "numero maximo de archivos adjuntos",
+        "mostrar numero de palabras",
+        "limite de megas en foro",
+        "cuantos archivos pueden subir en el foro",
         "recuento de palabras"
       ],
-      "response": "Profe, para administrar los archivos y documentos que tus estudiantes comparten al participar en el foro:\n1. Abre el acordeón **Adjuntos y recuento de palabras**[cite: 35, 38].\n2. En **Tamaño máximo del archivo adjunto**, selecciona el límite adecuado (por ejemplo, 5MB) para cuidar el almacenamiento de la plataforma[cite: 38].\n3. En **Número máximo de archivos adjuntos**, define cuántos documentos o imágenes puede adjuntar el estudiante por mensaje (suele configurarse entre 1 y 9)[cite: 38].\n4. Si lo requieres, en **Mostrar número de palabras** puedes activarlo para que Moodle cuente automáticamente la extensión de las intervenciones de tus alumnos[cite: 38]."
+      "response": "En el apartado **Adjuntos y recuento de palabras** controlas los archivos que los estudiantes pueden anexar en sus mensajes y el conteo de texto, mediante tres campos:\n\n- **Tamaño máximo del archivo adjunto:** define el peso límite permitido por cada archivo (por ejemplo, viene configurado en **5MB** para cuidar el espacio de la plataforma).\n- **Número máximo de archivos adjuntos:** indica cuántos archivos puede subir un estudiante en un mismo mensaje (aparece en **9** por defecto, o puedes dejarlo en **0** si no requieres adjuntos).\n- **Mostrar número de palabras:** permite elegir **Sí** o **No** (viene en **No**) para que la plataforma muestre automáticamente cuántas palabras escribió el estudiante en cada aporte."
     },
     {
       "tag": "foro_suscripcion_y_rastreo",
       "patterns": [
-        "suscripcion y seguimiento", "modalidad de suscripcion", "suscricion forzosa",
-        "suscripcion opcional", "suscripcion automatica", "rastreo de lectura",
-        "notificaciones de foro por correo", "como hago para que les llegue correo del foro"
+        "suscripcion y seguimiento",
+        "modalidad de suscripcion",
+        "suscripcion forzosa",
+        "suscripcion opcional",
+        "suscripcion automatica",
+        "suscripcion deshabilitada",
+        "rastreo de lectura",
+        "notificaciones de foro por correo",
+        "como hago para que les llegue correo del foro"
       ],
-      "response": "Con gusto te oriento en este punto, profe. Para gestionar cómo los estudiantes reciben las alertas del foro:\n1. Ubica el acordeón **Suscripción y seguimiento**[cite: 35, 39, 40].\n2. En **Modalidad de suscripción**, elige cómo se inscribirán a las notificaciones:\n   - *Suscripción opcional:* El estudiante decide libremente si se suscribe o no[cite: 39, 40].\n   - *Suscripción forzosa:* Todos quedan inscritos obligatoriamente y reciben cada aporte en su correo institucional (@ut.edu.co)[cite: 39, 40].\n   - *Suscripción automática:* Inicia suscrito pero puede desactivarla cuando lo prefiera[cite: 39, 40].\n3. En **Rastreo de lectura**, puedes dejarlo en 'Opcional' para que la plataforma resalte visualmente los mensajes nuevos que el alumno aún no ha leído[cite: 40, 41]."
+      "response": "En el apartado **Suscripción y seguimiento** configuras las notificaciones por correo y el aviso de mensajes sin leer mediante dos opciones:\n\n- **Modalidad de suscripción:**\n  - **Suscripción opcional** (por defecto): cada estudiante decide si quiere suscribirse o no.\n  - **Suscripción forzosa:** todos quedan suscritos de forma obligatoria y reciben los aportes en su correo.\n  - **Suscripción automática:** todos inician suscritos, pero pueden cancelar las notificaciones cuando prefieran.\n  - **Suscripción deshabilitada:** nadie puede suscribirse a las notificaciones del foro.\n- **Rastreo de lectura:** permite que la plataforma resalte visualmente los mensajes nuevos que el estudiante todavía no ha leído."
     },
     {
       "tag": "foro_bloqueo_discusiones",
       "patterns": [
-        "bloqueo de discusion", "bloquear discusiones despues de un tiempo de inactividad",
-        "umbral de mensajes para bloqueo", "cerrar foro por inactividad", "bloquear foro viejo"
+        "bloqueo de discusion",
+        "bloquear discusiones",
+        "bloquear discusiones despues de un tiempo de inactividad",
+        "cerrar foro por inactividad",
+        "bloquear foro viejo",
+        "como bloqueo un hilo inactivo"
       ],
-      "response": "Profe, si deseas que el foro se bloquee automáticamente tras cierto tiempo sin que nadie escriba:\n1. Despliega el acordeón **Bloqueo de discusión**[cite: 35, 41].\n2. En la opción **Bloquear discusiones después de un tiempo de inactividad**, selecciona el periodo de tiempo (desde 1 día, 1 semana, hasta 1 año) tras el cual el foro ya no aceptará más réplicas en los hilos inactivos[cite: 41]."
+      "response": "En el apartado **Bloqueo de discusión** puedes cerrar automáticamente los temas en los que nadie vuelve a participar:\n\n- En el campo **Bloquear discusiones después de un tiempo de inactividad** (que viene en **No bloquear discusiones** por defecto), selecciona el periodo que prefieras (por ejemplo, 1 día, 1 semana o 1 mes) para que la plataforma cierre el hilo de forma automática cuando pase ese tiempo sin nuevos mensajes."
     },
     {
-      "tag": "foro_calificacion_y_evaluacion",
+      "tag": "foro_umbral_mensajes",
       "patterns": [
-        "como califico un foro", "poner nota al foro", "calificar del 1 al 5",
-        "escala tradicional", "evaluacion del foro completo", "metodo de calificacion",
-        "guia de evaluacion", "rubrica en foro", "calificacion simple directa",
-        "asignar puntaje al foro", "calificacion maxima en foro", "tipo de consolidacion"
+        "umbral de mensajes para bloqueo",
+        "periodo de tiempo para bloqueo",
+        "limitar mensajes en el foro",
+        "cuantos mensajes puede enviar un estudiante",
+        "evitar spam en el foro",
+        "bloquear por exceso de mensajes"
       ],
-      "response": "Claro que sí, profe. Para configurar la evaluación y las notas de tu foro bajo la escala tradicional colombiana de **1.0 a 5.0**, haz lo siguiente:\n1. Dentro de la configuración, despliega el acordeón **Evaluación del foro completo** o **Calificaciones**[cite: 35, 42, 46].\n2. En el campo **Calificación**, selecciona el **Tipo** en **Escala** y elige la opción **Tradicional** para evaluar en el rango de **1.0 a 5.0**[cite: 42, 44, 45].\n3. En **Método de calificación**, puedes elegir *Calificación simple directa* si pones la nota de forma directa, o usar una *Guía de evaluación* o *Rúbrica* si prefieres calificar por criterios de desempeño[cite: 45].\n4. Si configuras valoraciones acumulativas, revisa el **Tipo de consolidación** (como *Promedio de valoraciones* o *Calificación máxima*) para promediar los aportes de tus estudiantes[cite: 46, 47]."
+      "response": "En el apartado **Umbral de mensajes para bloqueo** evitas que un estudiante publique demasiados mensajes en un periodo corto:\n\n- En **Período de tiempo para bloqueo** (por defecto viene en **No bloquear**), puedes elegir un rango de **1 día**, **2 días**, **3 días**, **4 días**, **5 días**, **6 días** o **1 Semana**.\n- Al seleccionar un periodo, se habilitan los campos para definir el número máximo de mensajes permitidos antes de bloquear temporalmente al estudiante y el umbral en el que recibirá una advertencia."
+    },
+    {
+      "tag": "foro_evaluacion_completo",
+      "patterns": [
+        "evaluacion del foro completo",
+        "como evaluo el foro completo",
+        "poner nota global al foro",
+        "calificar foro con puntuacion",
+        "calificar foro con escala",
+        "escala tradicional en foro",
+        "calificacion para aprobar foro",
+        "notificar a los estudiantes calificacion foro"
+      ],
+      "response": "En el apartado **Evaluación del foro completo** asignas una nota global a toda la participación del estudiante en el foro:\n\n- **Calificación (Tipo):** puedes elegir **Ninguna**, **Puntuación** (donde defines la **Calificación máxima**, que viene en 100 por defecto y puedes ajustar, por ejemplo a 5) o **Escala** (donde aparecen *Escala de competencia por defecto*, *Excelente/Muy pobre (5 puntos)*, *Tradicional* y *Vías de conocimiento separadas y conectadas*).\n- **Método de calificación:** viene en **Calificación simple directa**, y desde ahí también puedes cambiar a guía de evaluación o rúbrica.\n- **Categoría de calificaciones:** permite ubicar la nota dentro de una categoría del calificador o dejarla en **Sin categorizar**.\n- **Calificación para aprobar:** define la nota mínima requerida para aprobar el foro.\n- **Valor por defecto para \"Notificar a los estudiantes\":** permite elegir **Sí** o **No** (viene en **No**) para avisarles automáticamente cuando sean calificados."
+    },
+    {
+      "tag": "foro_calificaciones",
+      "patterns": [
+        "calificaciones del foro",
+        "apartado calificaciones del foro",
+        "como configuro la calificacion",
+        "como configuro la calificacion del foro",
+        "tipo de consolidacion",
+        "promedio de valoraciones",
+        "numero de valoraciones",
+        "calificacion maxima foro",
+        "calificacion minima foro",
+        "suma de valoraciones",
+        "calificar cada mensaje del foro",
+        "roles con permiso para calificar",
+        "limitar las valoraciones a los elementos con fechas",
+        "escala en calificaciones del foro"
+      ],
+      "response": "El apartado **Calificaciones** sirve para valorar individualmente cada mensaje o aporte de los estudiantes y definir cómo se calcula la nota final:\n\n- **Roles con permiso para calificar:** muestra qué roles pueden asignar valoraciones (mientras creas el foro aparece el aviso de que estará disponible al guardar la actividad).\n- **Tipo de consolidación:** viene en **No hay valoraciones** por defecto, y al desplegarlo puedes elegir entre **Promedio de valoraciones**, **Número de valoraciones**, **Calificación máxima**, **Calificación mínima** o **Suma de valoraciones**.\n- **Escala:** se habilita al elegir un tipo de consolidación y permite definir el **Tipo** entre **Ninguna**, **Escala** (con *Escala de competencia por defecto*, *Excelente/Muy pobre (5 puntos)*, *Tradicional* y *Vías de conocimiento separadas y conectadas*) o **Puntuación** (donde puedes ajustar la **Calificación máxima**, que viene en 100 por defecto).\n- **Limitar las valoraciones a los elementos con fechas en este rango:** casilla opcional para calificar únicamente los mensajes publicados dentro de un periodo específico.\n- **Categoría de calificaciones:** permite ubicar la nota en una categoría del calificador o dejarla en **Sin categorizar**.\n- **Calificación para aprobar:** campo para definir la nota mínima requerida para aprobar el foro."
     },
     {
       "tag": "foro_ajustes_comunes",
       "patterns": [
-        "ajustes comunes del modulo foro", "mostrar en la pagina del curso foro",
-        "ocultar a estudiantes foro", "modo de grupo foro"
+        "ajustes comunes del modulo foro",
+        "mostrar en la pagina del curso foro",
+        "ocultar a estudiantes foro",
+        "modo de grupo foro",
+        "agrupamiento foro",
+        "numero id foro",
+        "restringir foro por grupo"
+        
       ],
-      "response": "Profe, para controlar la visibilidad y los grupos en tu foro:\n1. Abre el acordeón **Ajustes comunes del módulo**[cite: 50].\n2. En **Disponibilidad**, puedes elegir \"Mostrar en la página del curso\" o \"Ocultar a estudiantes\" si estás terminando de estructurarlo[cite: 49, 50].\n3. En **Modo de grupo**, puedes configurar si trabajas con grupos separados o visibles[cite: 50, 51]."
+      "response": "En el apartado **Ajustes comunes del módulo** del foro controlas su visibilidad y el trabajo por grupos:\n\n- **Disponibilidad:** elige entre **Mostrar en la página del curso** u **Ocultar a estudiantes** si todavía lo estás preparando.\n- **Número ID:** campo opcional para asignar un identificador en caso de usar fórmulas en el calificador.\n- **Modo de grupo:** define si el foro funciona sin grupos, con **Grupos visibles** o con *Grupos separados*.\n- **Agrupamiento:** permite asociar el foro a un conjunto específico de grupos o dejarlo en **Ninguno**.\n- **Añadir restricción de acceso por grupo/agrupamiento:** botón rápido para limitar la entrada únicamente a los estudiantes del grupo seleccionado."
     },
     {
       "tag": "foro_restricciones_acceso",
       "patterns": [
-        "restrigir foro", "restringir foro", "restringir for", "como restrinjo el foro",
-        "condicionar el foro", "restringir foro si el estudiante no ha terminado otra actividad",
-        "bloquear acceso a foro", "restricciones de acceso foro"
+        "restrigir foro",
+        "restringir foro",
+        "como restrinjo el foro",
+        "condicionar el foro",
+        "restringir foro si el estudiante no ha terminado otra actividad",
+        "bloquear acceso a foro",
+        "restricciones de acceso foro",
+        "anadir restriccion foro",
+        "como funciona la restriccion de accesos a un foro"
       ],
-      "response": "Con todo el gusto te explico, profe. Para condicionar o restringir el acceso a tu foro (por ejemplo, exigir que el estudiante termine una actividad previa antes de entrar):\n1. Despliega el acordeón **Restricciones de acceso** dentro de la configuración del foro[cite: 52, 53].\n2. Haz clic en el botón **Añadir restricción...**[cite: 52, 53].\n3. En la ventana que aparece, selecciona la condición que prefieras, como **Finalización de actividad** (para exigir un entregable previo), **Fecha** o **Calificación**[cite: 52, 53, 54].\n4. Configura la regla para que las puertas de este foro se abran automáticamente solo cuando el estudiante cumpla con dicho requisito[cite: 53, 54]."
+      "response": "En el apartado **Restricciones de acceso** puedes definir condiciones para que solo ciertos estudiantes o en determinado momento puedan entrar al foro. Haz clic en **Añadir restricción...** y elige entre estas cinco opciones:\n\n- **Finalización de actividad:** exige que el estudiante haya completado (o no) otra actividad previa.\n- **Fecha:** restringe el ingreso desde o hasta una fecha y hora determinadas.\n- **Calificación:** requiere haber obtenido una nota específica en otra actividad.\n- **Perfil de usuario:** controla el acceso según campos del perfil del estudiante.\n- **Conjunto de restricciones:** permite agrupar varias reglas para que se apliquen en conjunto."
     },
     {
       "tag": "foro_finalizacion_actividad",
       "patterns": [
-        "finalizacion de actividad foro", "rastreo de finalizacion foro", "marcar foro como completado",
+        "finalizacion de actividad foro",
+        "rastreo de finalizacion foro",
+        "como funciona la finalizacion de actividad en el foro",
+        "marcar foro como completado",
+        "se espera finalizar en foro",
         "exigir replica en foro para terminar"
       ],
-      "response": "Profe, para configurar cómo Moodle marca este foro como completado para tus estudiantes:\n1. Abre el acordeón **Finalización de actividad**[cite: 54, 55].\n2. En **Rastreo de finalización**, selecciona \"Mostrar la actividad como completada cuando se cumplan las condiciones\"[cite: 54, 55].\n3. Puedes marcar casillas específicas como requerir que el estudiante vea el foro, o definir que **debe aportar debates o réplicas** ingresando el número mínimo de mensajes necesarios para obtener su visto bueno de finalización[cite: 54, 55]."
+      "response": "En el apartado **Finalización de actividad** defines cómo se marca el foro como completado para el estudiante:\n\n- **Rastreo de finalización:** ofrece tres opciones en el menú desplegable:\n  - **No indicar finalización de la actividad.**\n  - **Los estudiantes pueden marcar manualmente la actividad como completada** (viene por defecto).\n  - **Mostrar la actividad como completada cuando se cumplan las condiciones** (permite exigir ver el foro, recibir calificación o publicar un mínimo de debates o réplicas).\n- **Se espera finalizar en:** fecha opcional que se activa marcando la casilla **Habilitar** a la derecha como recordatorio en el calendario del estudiante."
+    },
+    {
+      "tag": "foro_marcas",
+      "patterns": [
+        "marcas en el foro",
+        "marcas de un foro",
+        "como funciona las masrcas en el foro",
+        "para que son las marcas en los foros",
+        "para que sirven las marcas en el foro",
+        "etiquetas en el foro",
+        "administrar marcas estandar foro"
+      ],
+      "response": "En el apartado **Marcas** del foro puedes etiquetar la actividad con palabras clave para facilitar su búsqueda y organización dentro del curso:\n\n- **Administrar marcas estándar:** enlace para gestionar las etiquetas predefinidas disponibles.\n- **Introduzca etiquetas...:** campo donde escribes y agregas palabras clave relacionadas con la temática del foro."
+    },
+    {
+      "tag": "foro_competencias",
+      "patterns": [
+        "competencias en el foro",
+        "como funciona la competencia en el foro",
+        "competencias de un foro",
+        "para que son las competencias en los foros",
+        "competencias del curso foro",
+        "al finalizar la actividad competencias foro"
+      ],
+      "response": "En el apartado **Competencias** vinculas el foro con las competencias académicas configuradas en el curso mediante dos campos:\n\n- **Competencias del curso:** incluye el buscador **Buscar** para seleccionar las competencias asociadas a la actividad.\n- **Al finalizar la actividad:** menú desplegable donde defines qué acción toma la plataforma cuando el estudiante completa el foro:\n  - **No hacer nada** (viene por defecto).\n  - **Adjuntar evidencia.**\n  - **Enviar para revisión.**\n  - **Completar la competencia.**"
     },
     {
       "tag": "archivo_subida_general",
       "patterns": [
-        "archivo", "subir un archivo", "cargar un pdf", "como subo un documento",
-        "agregar lectura", "colocar guia", "subir material", "adjuntar archivo en la semana",
-        "agregar un nuevo archivo", "subir apuntes", "poner un documento en moodle",
+        "archivo",
+        "subir un archivo",
+        "como subo un archivo al curso",
+        "cargar un pdf",
+        "como subo un documento",
+        "agregar lectura",
+        "colocar guia",
+        "subir material",
+        "adjuntar archivo en la semana",
+        "agregar un nuevo archivo",
+        "subir apuntes",
         "como cargo un pdf al curso"
       ],
-      "response": "Profe, subir documentos y materiales de estudio a tu curso de Tu Aula Virtual es muy sencillo. Sigue estos pasos:\n1. Ingresa a tu curso, haz clic en el engranaje de la esquina superior derecha y selecciona **\"Activar edición\"**[cite: 17, 20].\n2. Ubica la semana o unidad temática donde requieres el material y haz clic en **\"+ Añadir una actividad o un recurso\"**[cite: 17, 20].\n3. Desplázate hasta el final de la lista, selecciona el recurso **Archivo** y presiona el botón **\"Agregar\"**[cite: 20].\n4. En la sección **General**, escribe el título del documento en el campo obligatorio **Nombre** y redacta una breve introducción en la **Descripción**[cite: 59]. Si deseas que los estudiantes lean esa descripción antes de abrir el documento, marca la casilla *\"Muestra la descripción en la página del curso\"*[cite: 59].\n5. En el recuadro **Seleccionar archivos**, arrastra tu PDF o documento de estudio directamente desde el escritorio de tu computador, o usa el ícono de la hoja con el signo '+' para buscarlo en tus carpetas[cite: 20, 59]."
+      "response": "Subir un documento a tu curso en **Tu Aula Virtual** es muy rápido. Sigue estos pasos:\n\n1. Ingresa al curso y haz clic en el botón rojo **Activar edición**, ubicado en la esquina superior derecha justo debajo del ícono de engranaje.\n2. Selecciona la pestaña o unidad temática donde deseas ubicar el espacio, baja hasta el final del contenido y haz clic en **+ Añadir una actividad o un recurso**, ubicado en la parte inferior derecha.\n3. Selecciona el recurso **Archivo**.\n4. En el apartado **General**, escribe el título obligatorio en **Nombre**, agrega una **Descripción** opcional (puedes marcar *Muestra la descripción en la página del curso* si deseas dejarla visible) y carga el documento en **Seleccionar archivos** arrastrándolo al recuadro o usando el ícono superior de agregar archivo.\n5. Si lo necesitas, ajusta los apartados opcionales: **Apariencia**, **Ajustes comunes del módulo**, **Restricciones de acceso**, **Finalización de actividad**, **Marcas** y **Competencias**.\n6. Haz clic en **Guardar cambios y regresar al curso** o en **Guardar cambios y mostrar**.\n\nSi tienes dudas sobre alguno de esos apartados, dime cuál y te lo explico al detalle."
     },
     {
       "tag": "archivo_apariencia_visualizacion",
       "patterns": [
-        "apariencia del archivo", "como se ve el archivo", "forzar descarga pdf",
-        "abrir archivo en ventana emergente", "incrustar archivo", "mostrar tamano del archivo",
-        "mostrar fecha de subida del archivo", "filtros del contenido del archivo"
+        "apariencia del archivo",
+        "como se ve el archivo",
+        "forzar descarga pdf",
+        "abrir archivo en ventana emergente",
+        "incrustar archivo",
+        "mostrar tamano del archivo",
+        "mostrar tipo de archivo",
+        "mostrar fecha de subida del archivo",
+        "mostrar descripcion del recurso",
+        "mostrar mas en apariencia del archivo",
+        "utilice filtros del contenido del archivo"
       ],
-      "response": "Con mucho gusto te oriento sobre cómo se visualiza el documento para tus estudiantes, profe:\n1. En la configuración del recurso Archivo, despliega el acordeón **Apariencia**[cite: 60, 61].\n2. En el menú desplegable **Mostrar**, tienes varias opciones excelentes para elegir:\n   - **En ventana emergente:** Es la más recomendada, ya que abre el PDF en una pestaña flotante cómoda sin sacar al estudiante del curso[cite: 60].\n   - **Incrustar:** Muestra el documento directamente embebido dentro de la página del curso[cite: 60].\n   - **Forzar descarga:** Obliga al navegador a descargar el archivo de inmediato al hacer clic[cite: 60].\n   - **Automático:** Deja que Moodle decida la mejor forma según el tipo de archivo[cite: 60].\n3. Abajo puedes marcar casillas opcionales para **Mostrar tamaño** o **Mostrar la fecha de subida/modificación** si quieres darles más contexto a tus alumnos[cite: 61]."
+      "response": "En el apartado **Apariencia** defines cómo se abre el documento cuando el estudiante hace clic y qué datos adicionales se muestran:\n\n- **Mostrar:** viene en **Automático** por defecto y ofrece cinco opciones:\n  - **Automático:** la plataforma elige la mejor forma de abrirlo según el formato.\n  - **Incrustar:** muestra el documento dentro de la misma página del curso.\n  - **Forzar descarga:** descarga el archivo directamente al computador del estudiante.\n  - **Abrir:** muestra el archivo ocupando la pestaña actual del navegador.\n  - **En ventana emergente:** abre el archivo en una ventana flotante aparte para no sacar al estudiante del curso.\n- **Casillas opcionales:** puedes marcar **Mostrar tamaño**, **Mostrar tipo**, **Mostrar la fecha de subida/modificación** y **Mostrar descripción del recurso** (esta última viene marcada por defecto).\n- **Mostrar más... (Utilice filtros del contenido del archivo):** al desplegar esta opción aparece el menú para aplicar filtros de la plataforma sobre el documento, con tres alternativas: **Ninguno** (por defecto), **Todos los archivos** o **Sólo archivos HTML**."
     },
     {
       "tag": "archivo_ajustes_comunes",
       "patterns": [
-        "ajustes comunes del modulo archivo", "ocultar archivo a estudiantes",
-        "mostrar archivo en la pagina del curso", "modo de grupo para archivo"
+        "ajustes comunes del modulo archivo",
+        "ocultar archivo a estudiantes",
+        "mostrar archivo en la pagina del curso",
+        "numero id archivo",
+        "visibilidad del archivo"
       ],
-      "response": "Profe, para administrar la visibilidad de tu documento en el curso:\n1. Abre el acordeón **Ajustes comunes del módulo**[cite: 62].\n2. En **Disponibilidad**, puedes seleccionar *\"Mostrar en la página del curso\"* si ya está listo para tus alumnos, o *\"Ocultar a estudiantes\"* si prefieres terminar de ajustarlo y revisarlo en borrador[cite: 62, 63]."
+      "response": "En el apartado **Ajustes comunes del módulo** del recurso Archivo encuentras dos campos:\n\n- **Disponibilidad:** permite elegir entre **Mostrar en la página del curso** (viene por defecto) u **Ocultar a estudiantes** mientras terminas de organizar el material.\n- **Número ID:** campo opcional para asignar un código identificador al recurso si lo necesitas para reportes o fórmulas."
     },
     {
       "tag": "archivo_restricciones_acceso",
       "patterns": [
-        "restringir archivo", "restringir lectura", "condicionar archivo",
-        "como pongo restricciones a un archivo", "bloquear archivo hasta que termine tarea",
-        "restringir acceso al documento"
-      ],
-      "response": "Claro que sí, profe. Para condicionar el acceso a un archivo (por ejemplo, para que los estudiantes solo puedan descargarlo después de entregar una tarea o cumplir una fecha):\n1. Despliega el acordeón **Restricciones de acceso**[cite: 63, 64].\n2. Haz clic en el botón **Añadir restricción...**[cite: 63, 64].\n3. Selecciona el criterio que prefieras, como **Finalización de actividad** (para condicionarlo a un entregable previo), **Fecha** o **Calificación**[cite: 52, 53, 63, 64].\n4. Configura la condición exacta para que el documento se desbloquee de forma automática cuando el estudiante cumpla el requisito[cite: 53, 64]."
+        "restringir archivo",
+        "restriccion de acceso en el archivo",
+        "restricciones de acceso archivo",
+        "restringir lectura",
+        "condicionar archivo",
+        "como pongo restricciones a un archivo",
+        "bloquear archivo hasta que termine tarea",
+        "restringir acceso al documento",
+        "como funciona la restriccion de acceso en el archivo",
+        "condicionar acceso al archivo",
+        "como restrinjo el archivo",
+        "como oculto el archivo "      ],
+      "response": "En el apartado **Restricciones de acceso** del archivo puedes condicionar quién lo ve y cuándo se habilita. Haz clic en **Añadir restricción...** y elige entre estas cinco opciones:\n\n- **Finalización de actividad:** exige completar (o no) otra actividad previa antes de habilitar el archivo.\n- **Fecha:** permite restringir el acceso desde o hasta una fecha y hora determinadas.\n- **Calificación:** requiere lograr una nota específica en otra actividad.\n- **Perfil de usuario:** controla el acceso según campos del perfil del estudiante.\n- **Conjunto de restricciones:** combina varias condiciones para que se apliquen en conjunto."
     },
     {
       "tag": "archivo_finalizacion",
       "patterns": [
-        "finalizacion de actividad archivo", "rastreo de finalizacion archivo",
-        "marcar archivo como completado", "exigir ver archivo para terminar"
+        "finalizacion de actividad archivo",
+        "rastreo de finalizacion archivo",
+        "marcar archivo como completado",
+        "se espera finalizar en archivo",
+        "exigir ver archivo para terminar"
       ],
-      "response": "Profe, para configurar el rastreo de finalización en tu recurso Archivo:\n1. Abre el acordeón **Finalización de actividad**[cite: 65, 66].\n2. En **Rastreo de finalización**, selecciona *\"Mostrar la actividad como completada cuando se cumplan las condiciones\"*[cite: 65, 66].\n3. Marca la casilla **El estudiante debe ver esta actividad para finalizarla**, lo cual le indicará a Moodle que asigne el visto bueno de completado en cuanto el alumno abra y lea el documento[cite: 65, 66]."
+      "response": "En el apartado **Finalización de actividad** del archivo configuras cómo se registra que el estudiante ya lo revisó:\n\n- **Rastreo de finalización:** permite elegir entre **No indicar finalización de la actividad**, **Los estudiantes pueden marcar manualmente la actividad como completada** (por defecto) o **Mostrar la actividad como completada cuando se cumplan las condiciones** (por ejemplo, al abrir y ver el documento).\n- **Se espera finalizar en:** fecha y hora opcionales que se activan marcando la casilla **Habilitar** a la derecha como recordatorio."
+    },
+    {
+      "tag": "archivo_marcas",
+      "patterns": [
+        "marcas en el archivo",
+        "marcas de un archivo",
+        "para que son las marcas en los archivos",
+        "para que sirven las marcas en el archivo",
+        "etiquetas en el archivo"
+      ],
+      "response": "En el apartado **Marcas** del archivo puedes agregar palabras clave para ubicar más fácil el documento dentro del curso:\n\n- **Administrar marcas estándar:** enlace para gestionar las etiquetas predefinidas.\n- **Introduzca etiquetas...:** campo donde escribes las palabras clave asociadas al material."
+    },
+    {
+      "tag": "archivo_competencias",
+      "patterns": [
+        "competencias en el archivo",
+        "competencias de un archivo",
+        "para que son las competencias en los archivos",
+        "competencias del curso archivo",
+        "al finalizar la actividad competencias archivo"
+      ],
+      "response": "En el apartado **Competencias** del archivo vinculas el documento con las competencias del curso mediante dos opciones:\n\n- **Competencias del curso:** campo **Buscar** para elegir las competencias ya creadas.\n- **Al finalizar la actividad:** menú desplegable con cuatro acciones posibles al completarse la actividad: **No hacer nada** (por defecto), **Adjuntar evidencia**, **Enviar para revisión** o **Completar la competencia**."
     },
     {
       "tag": "despedida",
       "patterns": [
-        "gracias", "muchas gracias", "listo profe", "perfecto", "hasta luego", "chao", "muy amable",
-        "muchas gracias por la ayuda", "mil gracias", "te lo agradezco", "quedo atento",
-        "listo muchas gracias", "muchas gracias por su tiempo", "muy amable profe",
-        "perfecto ya entendio", "listo ya pude configurar", "ok gracias", "nos vemos",
-        "bueno gracias", "le agradezco mucho su colaboracion"
+        "gracias",
+        "muchas gracias",
+        "listo profe",
+        "perfecto",
+        "hasta luego",
+        "chao",
+        "muy amable",
+        "muchas gracias por la ayuda",
+        "mil gracias",
+        "te lo agradezco",
+        "quedo atento",
+        "listo muchas gracias",
+        "muchas gracias por su tiempo",
+        "listo ya pude configurar",
+        "ok gracias",
+        "nos vemos",
+        "bueno gracias",
+        "le agradezco mucho su colaboracion"
       ],
-      "response": "Con todo el gusto, profe. Me alegra muchísimo haberte acompañado y facilitado el proceso en Tu Aula Virtual. Si más adelante te surge cualquier otra inquietud sobre foros o archivos, por aquí estaré siempre dispuesto a apoyarte. ¡Que tengas una excelente semana!"
+      "response": "Con todo gusto, profe. me alegra mucho haberte acompañado, si más adelante te surge cualquier otra duda sobre la configuracion de foros o archivos en sus cursos, por aquí estaré siempre dispuesta a apoyarte. ¡Que tengas una excelente día!"
     }
   ]
 }

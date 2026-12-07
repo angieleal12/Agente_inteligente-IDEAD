@@ -1,1 +1,424 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --app-bg: #F8F9FA;
+  --surface: #FFFFFF;
+  --surface-soft: #F1F4F4;
+  --foreground: #1F2933;
+  --muted: #64717D;
+  --border: #E1E6E8;
+  --emerald: #009E6D;
+  --emerald-hover: #00875D;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --app-bg: #1A1B1E;
+  --surface: #222428;
+  --surface-soft: #292B30;
+  --foreground: #F1F3F4;
+  --muted: #A7ADB4;
+  --border: #383B40;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: var(--app-bg);
+  color: var(--foreground);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 400;
+}
+
+h1,
+h2,
+.font-editorial {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.app-canvas {
+  min-height: 100vh;
+  background-color: var(--app-bg);
+  background-image:
+    radial-gradient(ellipse at 18% 0%, rgb(0 158 109 / 4%), transparent 34rem),
+    radial-gradient(ellipse at 90% 82%, rgb(0 158 109 / 2%), transparent 30rem);
+  color: var(--foreground);
+}
+
+:root[data-theme='dark'] .app-canvas {
+  background-image:
+    radial-gradient(ellipse at 18% 0%, rgb(0 158 109 / 5%), transparent 34rem),
+    radial-gradient(ellipse at 90% 82%, rgb(0 158 109 / 2%), transparent 30rem);
+}
+
+.theme-toggle {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 160ms ease, transform 160ms ease;
+}
+
+.theme-toggle:hover {
+  color: var(--emerald);
+}
+
+.theme-toggle:focus-visible {
+  outline: none;
+  color: var(--emerald);
+  transform: scale(1.08);
+}
+
+.brand-lockup {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.brand-logo-universidad {
+  display: block;
+  width: 172px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.brand-logo-idead {
+  display: block;
+  width: 84px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.brand-divider {
+  height: 32px;
+  width: 1px;
+  background: rgb(100 113 125 / 24%);
+}
+
+.brand-lockup-compact {
+  gap: 12px;
+}
+
+.brand-lockup-compact .brand-logo-universidad {
+  width: 150px;
+  height: 44px;
+}
+
+.brand-lockup-compact .brand-logo-idead {
+  width: 74px;
+  height: 44px;
+}
+
+.brand-lockup-compact .brand-divider {
+  height: 30px;
+}
+
+:root[data-theme='dark'] .brand-lockup img {
+  filter: brightness(0) invert(1);
+  opacity: 0.92;
+}
+
+:root[data-theme='dark'] .brand-divider {
+  background: rgb(255 255 255 / 28%);
+}
+
+.angie-avatar {
+  display: inline-flex;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 9999px;
+  background: #FFFFFF;
+  color: var(--emerald);
+  box-shadow: 0 3px 12px rgb(22 37 32 / 9%);
+}
+
+.angie-avatar-large {
+  width: 176px;
+  height: 176px;
+  border-width: 1px;
+  border-color: rgb(90 120 107 / 22%);
+  box-shadow: 0 8px 28px rgb(22 37 32 / 10%);
+}
+
+.welcome-bubble {
+  --welcome-bubble-start: rgb(225 245 235 / 88%);
+  --welcome-bubble-end: rgb(239 249 244 / 78%);
+  --welcome-bubble-border: rgb(0 158 109 / 18%);
+  position: relative;
+  border: 1px solid var(--welcome-bubble-border);
+  background: linear-gradient(135deg, var(--welcome-bubble-start), var(--welcome-bubble-end));
+  color: #173F33;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 55%), 0 12px 32px rgb(23 63 51 / 7%);
+}
+
+:root[data-theme='dark'] .welcome-bubble {
+  --welcome-bubble-start: rgb(27 76 62 / 55%);
+  --welcome-bubble-end: rgb(38 57 51 / 72%);
+  --welcome-bubble-border: rgb(154 195 177 / 18%);
+  border-color: var(--welcome-bubble-border);
+  background: linear-gradient(135deg, var(--welcome-bubble-start), var(--welcome-bubble-end));
+  color: #F2F7F4;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 8%), 0 12px 32px rgb(0 0 0 / 12%);
+}
+
+.welcome-tail {
+  position: absolute;
+  top: -40px;
+  left: calc(50% - 28px);
+  width: 56px;
+  height: 44px;
+  pointer-events: none;
+}
+
+.welcome-tail-mobile {
+  display: initial;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1px;
+}
+
+.welcome-tail-desktop {
+  display: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1px;
+}
+
+.welcome-entrance {
+  animation: welcome-entrance 650ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.chat-view-enter {
+  animation: welcome-entrance 450ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+@keyframes welcome-entrance {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.chat-message-user {
+  max-width: min(78%, 42rem);
+  border-radius: 22px 22px 4px 22px;
+  background: var(--emerald);
+  color: #FFFFFF;
+}
+
+.chat-message-agent {
+  max-width: min(82%, 44rem);
+  border: 1px solid var(--border);
+  border-radius: 4px 22px 22px 22px;
+  background: var(--surface);
+  color: var(--foreground);
+}
+
+.chat-composer {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.chat-composer-input {
+  border: 1px solid var(--border);
+  background: var(--app-bg);
+  color: var(--foreground);
+}
+
+.chat-composer-input::placeholder {
+  color: var(--muted);
+}
+
+.chat-composer-input:focus {
+  border-color: var(--emerald);
+  outline: 2px solid rgb(0 158 109 / 15%);
+}
+
+:root[data-theme='dark'] .bg-white {
+  background-color: var(--surface);
+}
+
+:root[data-theme='dark'] .bg-slate-50 {
+  background-color: var(--app-bg);
+}
+
+:root[data-theme='dark'] .bg-slate-100 {
+  background-color: var(--surface-soft);
+}
+
+:root[data-theme='dark'] .bg-slate-200 {
+  background-color: #34373D;
+}
+
+:root[data-theme='dark'] .bg-slate-800,
+:root[data-theme='dark'] .bg-slate-900,
+:root[data-theme='dark'] .bg-slate-950 {
+  background-color: var(--surface);
+}
+
+:root[data-theme='dark'] .text-slate-900,
+:root[data-theme='dark'] .text-slate-800,
+:root[data-theme='dark'] .text-slate-700 {
+  color: #E8EAED;
+}
+
+:root[data-theme='dark'] .text-slate-600 {
+  color: #CDD1D6;
+}
+
+:root[data-theme='dark'] .text-slate-500,
+:root[data-theme='dark'] .text-slate-400 {
+  color: #A5ABB2;
+}
+
+:root[data-theme='dark'] .text-slate-300 {
+  color: #C2C7CD;
+}
+
+:root[data-theme='dark'] .border-slate-100,
+:root[data-theme='dark'] .border-slate-200,
+:root[data-theme='dark'] .border-slate-300,
+:root[data-theme='dark'] .border-slate-600,
+:root[data-theme='dark'] .border-slate-700 {
+  border-color: var(--border);
+}
+
+:root[data-theme='dark'] .divide-slate-100 > :not(:last-child) {
+  border-color: var(--border);
+}
+
+:root[data-theme='dark'] .bg-amber-50 {
+  background-color: #3A3020;
+}
+
+:root[data-theme='dark'] .text-amber-700 {
+  color: #F2C879;
+}
+
+:root[data-theme='dark'] .border-amber-200 {
+  border-color: #62502B;
+}
+
+:root[data-theme='dark'] .bg-red-50 {
+  background-color: #3A2426;
+}
+
+:root[data-theme='dark'] .text-red-700 {
+  color: #F1A2A5;
+}
+
+:root[data-theme='dark'] .border-red-200 {
+  border-color: #65373B;
+}
+
+@media (min-width: 768px) {
+  .angie-avatar-large {
+    width: 208px;
+    height: 208px;
+  }
+
+  .welcome-tail {
+    top: 50%;
+    left: -50px;
+    transform: translateY(-50%);
+  }
+
+  .welcome-tail-mobile {
+    display: none;
+  }
+
+  .welcome-tail-desktop {
+    display: initial;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-lockup {
+    gap: 6px;
+  }
+
+  .brand-logo-universidad {
+    width: 100px;
+    height: 40px;
+  }
+
+  .brand-logo-idead {
+    width: 50px;
+    height: 40px;
+  }
+
+  .brand-lockup-compact {
+    gap: 6px;
+  }
+
+  .brand-lockup-compact .brand-logo-universidad {
+    width: 92px;
+    height: 40px;
+  }
+
+  .brand-lockup-compact .brand-logo-idead {
+    width: 46px;
+    height: 40px;
+  }
+
+  .brand-divider {
+    height: 26px;
+  }
+
+  .angie-avatar-large {
+    width: 160px;
+    height: 160px;
+  }
+
+  .chat-message-user,
+  .chat-message-agent {
+    max-width: 88%;
+  }
+}
